@@ -1,28 +1,28 @@
 {
-"meta_date": "2026-11-16T02:01:05+00:00",
+"meta_date": "2026-11-23T02:43:07+00:00",
 "title_date": "Nov 2026",
 "langChrm": [
-{"name":"Rust", "loc":3346377},
-{"name":"H", "loc":7142280},
-{"name":"C", "loc":769844},
-{"name":"C++, Hxx", "loc":24039687},
-{"name":"ObjC", "loc":1916737},
-{"name":"Build files (gn, gni)", "loc":985195},
-{"name":"TypeScript", "loc":1810974},
-{"name":"JavaScript", "loc":3123058},
-{"name":"HTML", "loc":6283365},
-{"name":"Python", "loc":1653163},
-{"name":"Java", "loc":3367732},
-{"name":"Assembly", "loc":8120}
+{"name":"Rust", "loc":3361974},
+{"name":"H", "loc":7175574},
+{"name":"C", "loc":770117},
+{"name":"C++, Hxx", "loc":24301409},
+{"name":"ObjC", "loc":1950870},
+{"name":"Build files (gn, gni)", "loc":991055},
+{"name":"TypeScript", "loc":1836081},
+{"name":"JavaScript", "loc":3128346},
+{"name":"HTML", "loc":6319686},
+{"name":"Python", "loc":1671067},
+{"name":"Java", "loc":3419331},
+{"name":"Assembly", "loc":8165}
 ],
 "langFf": [
-{"name":"Rust", "loc":6309412},
-{"name":"C", "loc":5698845},
-{"name":"C++", "loc":11405872},
-{"name":"JavaScript", "loc":14928005},
-{"name":"HTML", "loc":7044312},
-{"name":"Python", "loc":2273300},
-{"name":"Java", "loc":149673},
+{"name":"Rust", "loc":6360653},
+{"name":"C", "loc":5648637},
+{"name":"C++", "loc":11625015},
+{"name":"JavaScript", "loc":14973164},
+{"name":"HTML", "loc":7104497},
+{"name":"Python", "loc":2290483},
+{"name":"Java", "loc":151306},
 {"name":"Assembly", "loc":300614}
 ]
 }
